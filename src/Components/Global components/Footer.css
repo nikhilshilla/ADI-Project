@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* slider wraper */
+.footer-logos-slider {
+    background: #ffffff;
+    border-top: 1px solid #ddd;
+    padding: 18px 0;
+    margin-top: 60px;
+    overflow: hidden;
+}
+
+/* slider - track */
+.slider-track {
+    display: flex;
+    width: max-content;
+    animation: slide-left 5s linear infinite;      /* mentioned animation */
+}
+
+/* image */
+.slider-track img {
+    height: 48px;
+    margin: 0 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* animation on X axis*/
+@keyframes slide-left {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+
+/* use to stop the animation  */
+.footer-logos-slider:hover .slider-track {
+    animation-play-state: paused;
+}
+
+
+/* MAIN FOOTER */
+.footer {
+    margin-top: 2px;
+    background: #0b5d1e;
+    color: #ffffff;
+}
+
+/* TOP LINK SECTION */
+.footer-links {
+    padding: 25px 20px;
+    border-bottom: 2px solid white;
+}
+
+.footer-links .container {
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-links ul {
+    list-style: none;
+    width: 23%;
+    min-width: 220px;
+}
+
+.footer-links ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer-links ul li::before {
+    content: "* ";
+    margin-right: 4px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+
+
+/* bottom info section  */
+.footer-info {
+    padding: 20px;
+}
+
+.footer-info .container {
+    max-width: 1400px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* left info */
+.footer-left {
+    width: 5%;
+    min-width: 260px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer-left strong {
+    font-weight: bold;
+}
+
+.social-icons {
+    margin-top: 10px;
+}
+
+.social-icons span {
+    display: inline-block;
+    width: 26px;
+    height: 26px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 26px;
+    margin-right: 6px;
+    font-size: 14px;
+}
+
+/* center info */
+.footer-center {
+    width: 40%;
+    min-width: 280px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer-center a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* map */
+.footer-right {
+    width: 25%;
+    min-width: 260px;
+}
+
+.footer-right iframe {
+    width: 100%;
+    height: 180px;
+    border: 0;
+    border-radius: 4px;
+}
+/*++++++++++++++++++++++++*/
+
+@media (max-width: 1024px) {
+    .footer-links ul {
+        width: 45%;
+        margin-bottom: 20px;
+    }
+
+    .footer-left,
+    .footer-center,
+    .footer-right {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-links .container,
+    .footer-info .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links ul,
+    .footer-left,
+    .footer-center,
+    .footer-right {
+        width: 100%;
+    }
+
+    .slider-track img {
+        height: 32px;
+        margin: 0 18px;
+    }
+
+    .footer-right iframe {
+        height: 220px;
+    }
+}

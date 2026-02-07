@@ -1,0 +1,428 @@
+ body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  margin: 0;
+  padding: 30px;
+}
+
+.minister-wrapper{
+    display:flex;
+    gap:30px;
+    margin-top: 50px;
+    justify-content:center;
+}
+
+.minister-card{
+    display:flex;
+    gap:25px;
+    width:50%;
+    background:#f5f5f5;
+    padding:30px;
+    border:1px solid #ddd;
+    box-sizing:border-box;
+}
+
+.minister-img{
+    width:160px;
+    height:200px;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.minister-img img{
+    max-width:100%;
+    max-height:100%;
+}
+
+.minister-content h3{
+    margin:0;
+    font-size:28px;
+    color:#2f6b1f;
+    font-weight:700;
+}
+
+.minister-content h4{
+    margin:8px 0 15px;
+    font-size:20px;
+    color:#2f6b1f;
+    font-weight:600;
+}
+
+.minister-content p{
+    margin:0 0 20px;
+    font-size:16px;
+    color:#333;
+    line-height:1.5;
+}
+
+.social{
+    margin-top:10px;
+}
+
+.social span{
+    font-weight:600;
+    display:block;
+    color: white;
+    margin-bottom:8px;
+}
+
+.social a{
+    text-decoration:none;
+    font-size:20px;
+    margin-right:10px;
+    /* color:#0a66ff; */
+}
+
+.social a:hover{
+    opacity:0.7;
+}
+
+
+/* +++++++++++++++++++++++++++++++++++++++ */
+
+
+.info-wrapper {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 40px;
+  margin-top: 50px;
+  align-items: start;
+} 
+
+/* Latest Updates */
+ .latest-updates h2 {
+  color: #1f7a1f;
+  font-size: 26px;margin-top: 25px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.scroll-container {
+  height: 400px;          
+  overflow: hidden;
+  margin-top: 10px;
+  background: #f6f6f6;
+  padding: 20px 25px;
+  border-radius: 6px;
+}
+
+.scroll-list {
+  list-style-type: square;
+  padding-left: 20px;
+  margin: 0;
+
+  animation: scrollUp 25s linear infinite;
+}
+
+.scroll-list li {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+@keyframes scrollUp {
+  0% {
+    transform: translateY(100%);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+
+.view-more-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 18px;
+  background: #1f7a1f;
+  color: #fff;
+  font-size: 14px;
+  border-radius: 6px;
+  text-decoration: none;
+} */
+
+
+/* Calendar */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+}
+
+.calendar-container {
+  width: 700px;
+  margin: 20px auto;
+}
+
+/* ===== TITLE ===== */
+.calendar-title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  color: #1b7f1b;
+  margin-bottom: 18px;
+}
+
+/* ===== GRID ===== */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border: 1px solid #ddd;
+}
+
+/* ===== DAY HEADER ===== */
+.day-header {
+  text-align: center;
+  padding: 12px 0;
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ===== CELL ===== */
+.day-cell {
+  height: 100px;
+  border: 1px solid #ddd;
+  position: relative;
+  padding: 6px;
+  background: #fff;
+}
+
+/* highlighted day */
+.day-cell.active {
+  background: #eaffea;
+}
+
+/* ===== DATE NUMBER ===== */
+.date {
+  position: absolute;
+  top: 6px;
+  right: 10px;
+  font-size: 20px;
+  color: #888;
+}
+
+.date.red {
+  color: #d26b63;
+}
+
+/* ===== COUNT BADGE ===== */
+.count {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  width: 26px;
+  height: 26px;
+  background: #c8483f;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== DOTS ===== */
+.dots {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.blue { background: #1e88ff; }
+.green { background: #2e7d32; }
+
+/* ===== BUTTONS ===== */
+.calendar-buttons {
+  margin-top: 16px;
+  display: flex;
+  gap: 16px;
+}
+
+.calendar-buttons button {
+  background: #1b7f1b;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 3px;
+  cursor: default;
+}
+
+.today-btn {
+  background: transparent;
+  color: #1b7f1b;
+  font-weight: bold;
+}
+
+
+
+/* ================= RESPONSIVE ================= */
+
+/* ---------- Large Tablets (≤1024px) ---------- */
+@media (max-width: 1024px) {
+
+  body {
+    padding: 20px;
+  }
+
+  /* Minister Section */
+  .minister-wrapper {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .minister-card {
+    width: 100%;
+  }
+
+  /* Info section */
+  .info-wrapper {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  /* Calendar */
+  .calendar-container {
+    width: 100%;
+    max-width: 650px;
+  }
+
+  .calendar-title {
+    font-size: 26px;
+  }
+}
+
+/* ---------- Tablets (≤768px) ---------- */
+@media (max-width: 768px) {
+
+  /* Minister card */
+  .minister-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .minister-img {
+    width: 150px;
+    height: 190px;
+  }
+
+  .minister-content h3 {
+    font-size: 24px;
+  }
+
+  .minister-content h4 {
+    font-size: 18px;
+  }
+
+  .minister-content p {
+    font-size: 15px;
+  }
+
+  /* Latest updates */
+  .latest-updates h2 {
+    font-size: 24px;
+  }
+
+  .scroll-container {
+    height: 320px;
+    padding: 18px;
+  }
+
+  /* Calendar */
+  .day-cell {
+    height: 90px;
+  }
+
+  .calendar-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* ---------- Mobile (≤480px) ---------- */
+@media (max-width: 480px) {
+
+  body {
+    padding: 14px;
+  }
+
+  /* Minister */
+  .minister-img {
+    width: 130px;
+    height: 170px;
+  }
+
+  .minister-content h3 {
+    font-size: 22px;
+  }
+
+  .minister-content h4 {
+    font-size: 16px;
+  }
+
+  .minister-content p {
+    font-size: 14px;
+  }
+
+  /* Latest Updates */
+  .latest-updates h2 {
+    font-size: 22px;
+  }
+
+  .scroll-container {
+    height: 260px;
+  }
+
+  .scroll-list li {
+    font-size: 14px;
+  }
+
+  /* Calendar */
+  .calendar-title {
+    font-size: 22px;
+  }
+
+  .day-cell {
+    height: 75px;
+  }
+
+  .date {
+    font-size: 16px;
+  }
+
+  .count {
+    width: 22px;
+    height: 22px;
+    font-size: 12px;
+  }
+
+  .calendar-buttons button {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+}
+
+/* ---------- Small Phones (≤360px) ---------- */
+@media (max-width: 360px) {
+
+  .day-cell {
+    height: 65px;
+  }
+
+  .dots {
+    margin-top: 32px;
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+  }
+}
